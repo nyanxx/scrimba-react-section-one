@@ -2,34 +2,29 @@ import "./index.css";
 import { createRoot } from "react-dom/client";
 const root = createRoot(document.getElementById("root"));
 
-/**
-Custom Components Challenge Part 2
-
-Part 2: 
-- Add a `<header>` element with an `<img />` element with the image of the 
-  React logo inside (src="react-logo.png") and make sure to set the 
-  width to something more manageable so it doesn't take up the whole screen.
-  Also, as always, you should include some alt text on the image.
-- Add an `<h1>` with some text describing the page. (E.g. "Reasons
-  I'm excited to learn React"). Place it above the ordered list, then wrap
-  the `<h1>` and `<ol>` inside a `<main>` element to keep our semantic
-  structure flowing well.
-- Add a `<footer>` after the list that says: 
-    "© 20xx <last name here> development. All rights reserved."
+/** Mini Challenge: Custom Components - Parent/Child Components
+ *
+ * Move the `header` element from the Page component into
+ * its own component called "Header"
+ *
+ * Then render an instance of the Header component inside
+ * the Page component where the `header` used to be.
+ *
+ * Now do same for the other : main and footer
  */
 
 function Header() {
   return (
     <header>
-      <img src="src/assets/react.svg" alt="react logo" width="50px" />
+      <img src="./src/assets/react.svg" width="40px" alt="React logo" />
     </header>
   );
 }
 
-function Page() {
+function Main() {
   return (
     <main>
-      <h1>Reasons I'm excited to learn React</h1>
+      <h1>Reason I am excited to learn React</h1>
       <ol>
         <li>
           React is a popular library, so I will be able to fit in with all the
@@ -46,15 +41,19 @@ function Page() {
 function Footer() {
   return (
     <footer>
-      <small>© 2025 React course by Scrimba. All rights reserved.</small>
+      <small>© 2024 Ziroll development. All rights reserved.</small>
     </footer>
-  )
+  );
 }
 
-root.render(
-  <>
-    <Header />
-    <Page />
-    <Footer />
-  </>
-);
+function Page() {
+  return (
+    <>
+      <Header />
+      <Main />
+      <Footer />
+    </>
+  );
+}
+
+root.render(<Page />);
