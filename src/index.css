@@ -5,6 +5,8 @@
 body {
   margin: 0;
   font-family: Inter, sans-serif;
+  background-color: #282d35;
+  color: #ffffff;
 }
 
 .react-logo {
@@ -33,27 +35,26 @@ nav span {
 }
 
 Main {
-  background-color: #282d35;
-  color: #ffffff;
-  padding: 3.1rem 1.8rem 4.3rem;
+  padding: 2rem 1.8rem;
 }
 
 Main h1 {
-  margin: 0 auto;
   font-size: 2.4rem;
   font-weight: bold;
 }
 
 Main ul li {
-    font-size: 1rem;
-    margin-bottom: 0.6rem;
-    
+  font-size: 1rem;
+  /* margin-bottom: 0.6rem; */
+  /* margin-block: 10px; */
+  padding-block: 10px;
+  line-height: 19px;
 }
 Main ul li:first-of-type {
-    margin-top: 1.8rem;
+  margin-top: 1.8rem;
 }
 
 li::marker {
-    color: #61dafb;
-    font-size: 1.8rem;
+  color: #61dafb;
+  font-size: 1.8rem;
 }
