@@ -1,21 +1,19 @@
 * {
   box-sizing: border-box;
-  /* outline: rgba(255, 0, 0, 0.569) 1px solid;
-  outline-offset: -1px; */
 }
 
 body {
   margin: 0;
-  font-family: Inter;
+  font-family: Inter, sans-serif;
 }
 
 .react-logo {
-  width: 28.93px;
-  height: 28.93px;
+  width: 1.8rem;
+  height: 1.8rem;
 }
 
 header {
-  height: 91px;
+  height: 5.6rem;
   background-color: #21222a;
   margin-bottom: 0;
 }
@@ -24,42 +22,38 @@ nav {
   display: flex;
   align-items: center;
   height: 100%;
-  margin-left: 30px;
-  gap: 5px;
+  margin-left: 1.8rem;
+  gap: 0.3rem;
 }
 
 nav span {
   color: #61dafb;
-  font-size: 22.25px;
+  font-size: 1.4rem;
   font-weight: bold;
-  /* display: flex;
-  align-items: center; */
 }
 
 Main {
   background-color: #282d35;
   color: #ffffff;
-  padding: 50px 30px 70px;
+  padding: 3.1rem 1.8rem 4.3rem;
 }
 
 Main h1 {
   margin: 0 auto;
-  font-size: 39.06px;
+  font-size: 2.4rem;
   font-weight: bold;
 }
 
 Main ul li {
-    /* line-height: 2rem; */
-    font-size: 16px;
-    /* color: #61dafb; */
-    margin-bottom: 10px;
+    font-size: 1rem;
+    margin-bottom: 0.6rem;
     
 }
 Main ul li:first-of-type {
-    margin-top: 30px;
+    margin-top: 1.8rem;
 }
 
 li::marker {
     color: #61dafb;
-    font-size: 30px;
+    font-size: 1.8rem;
 }
