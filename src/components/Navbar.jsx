@@ -1,6 +1,6 @@
 /**
  * ReactFacts Project - Navbar & Styling Exercise #1 Challenge: complete the Navbar to match the Figma design
- * 
+ *
  * Hints:
  * - for semantic HTML purposes, the Navbar should render
  *   a <header> with a <nav> nested inside. The image and "ReactFacts"
@@ -10,7 +10,16 @@
  */
 
 export default function Navbar() {
-    return (
-        <h1>Navbar component here</h1>
-    )
+  return (
+    <header>
+      <nav>
+        <img
+          src="./src/react-logo.png"
+          alt="React Logo"
+          className="react-logo"
+        />
+        <span className="nav-text">ReactFacts</span>
+      </nav>
+    </header>
+  );
 }
